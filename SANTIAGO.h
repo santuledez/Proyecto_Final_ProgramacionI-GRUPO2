@@ -45,12 +45,26 @@ struct COMBO
     int CantidadVendida;
 };
 
+struct FECHA
+{
+    int dia;
+    int mes;
+    int año;
+};
+
+struct HORA
+{
+    int Horas;
+    int Minutos;
+};
 
 struct PEDIDIO
 {
     unsigned int NumeroPedidio;
     char CI[10];
     int TipoPedidio; // (1. Mesa, 2. Autoservicio, 3. PedidiosYa)
+    FECHA Fecha;
+    HORA Hora;
     int EstadoPedido; // (1. Pendiente, 2. En Preparacion, 3. Listo, 4. Entregado)
     int CantidadProductos;
     double TotalPedido;
@@ -60,7 +74,7 @@ struct FACTURA
 {
     unsigned int NumeroFactura;
     unsigned int NumeroPedidioAsociado;
-    time_t FechayHoraEmision = time(0);
+    FECHA FechaEmision;
     int MetodoPago; // (1. Efectivo, 2. Tarjeta, 3. QR)
     char NIT[10];
 };
