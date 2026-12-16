@@ -5,6 +5,7 @@
      - Clientes (archivo binario Clientes.bin): buscar por CI, adicionar,
        modificar y reporte de clientes con su cantidad de pedidos.
      - Los menus del sistema (principal, productos, combos, pedir y reportes).
+     - Limpiar codigo final
    ============================================================================ */
 
 #ifndef GIULIANA_H
