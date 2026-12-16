@@ -5,7 +5,7 @@
      - Clientes (archivo binario Clientes.bin): buscar por CI, adicionar,
        modificar y reporte de clientes con su cantidad de pedidos.
      - Los menus del sistema (principal, productos, combos, pedir y reportes).
-     - Limpiar codigo final
+     - Limpieza del codigo final
    ============================================================================ */
 
 #ifndef GIULIANA_H
@@ -252,7 +252,7 @@ vector<CLIENTE> CargarClientes(string NombreArchivoClientes)
 {
     vector<CLIENTE> lista;
     CLIENTE cliente;
-    ifstream archivo(NombreArchivoClientes.c_str(), ios::binary);
+    ifstream archivo(NombreArchivoClientes, ios::binary);
     // Si el archivo todavia no existe, read falla de inmediato y la lista queda vacia
     while (archivo.read((char *)&cliente, sizeof(CLIENTE)))
     {
